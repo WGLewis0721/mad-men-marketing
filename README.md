@@ -16,3 +16,11 @@ For a new product, work left to right. For an existing brief, start where you ar
 For any agent, say: “Read `skills/<name>/SKILL.md` and apply it to this brief: …” You can also paste the file into a chat. For tools that support native skills, install the chosen folder using that tool's setup. Don't assume that storing a folder here installs it in an agent.
 
 Carry five facts between skills: audience and situation, observed evidence, the leading hypothesis, verified product proof, and the desired next action. Never put private research, customer identifiers, or credentials in this repository.
+
+## Documented methods and media references
+
+- [Method library](references/method-library.md): named techniques, sources, what to borrow, and what the source does not establish.
+- [Media playbook](references/media-playbook.md): film, TV, radio, animation, and advertising conventions; includes a worked three-format adaptation.
+- [Campaign studies](references/campaign-studies.md): real examples from Apple and Wieden+Kennedy, annotated as craft references.
+
+Before developing material, choose a documented method that fits the buyer's obstacle and a medium that can express the idea. If using a campaign reference, name the transferable technique rather than asking for a recognizable imitation. State what comes from the source, what is observed about your buyer, and what you're proposing to test. Keep this rationale outside publishable copy. See the [source record](references/method-library.md#source-record) for the handoff.

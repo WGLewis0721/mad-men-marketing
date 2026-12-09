@@ -26,3 +26,7 @@ Do not use shame, fabricated social proof, false urgency, or unsupported transfo
 ## Example
 
 A busy parent wants to keep a promise to their kid. Show the child asking to shoot hoops on Saturday, the parent reserving an hour in a planner before other commitments pile up, then the two of them laughing after a missed shot. The planner helps hold the time; it does not fix family life.
+
+## Documented methods
+
+Use M05 for character choice and visible change in the [method library](../../references/method-library.md). Use the [media playbook](../../references/media-playbook.md) to decide who sees, speaks, or acts. A campaign example can show the mechanism, but do not recreate its distinctive execution.

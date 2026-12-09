@@ -15,3 +15,7 @@ Begin with one audience, one motive, one belief to change, one verified proof po
 For video, write what viewers see, hear, and read. For a landing page, pair a distinct lead with a one-sentence explanation, proof, and proportional CTA. For launch copy, make the offer and next action easy to find. Deliver only the formats requested. Keep hypothesis and rationale separate from publishable copy.
 
 Do not fabricate urgency, testimonials, performance, or shipped features; avoid shame and hidden terms. In high-stakes or child-related contexts, address the responsible decision-maker and only use substantiated claims.
+
+## Documented methods
+
+Use the [media playbook](../../references/media-playbook.md) to choose a format and point of view. Use M10 for video, M09 for audio, and M12 for claims in the [method library](../../references/method-library.md). Add the chosen method ID and reference to the private creative brief, not the published copy.

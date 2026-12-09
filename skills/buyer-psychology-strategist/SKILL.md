@@ -14,3 +14,7 @@ Complement the product-first view: the goal is to explain a choice from the buye
 5. Return a decision map: trigger → alternative → desired outcome and feeling → obstacle → belief to change → credible proof → next action. Recommend whether the next move is more research, product or offer improvement, positioning, or creative.
 
 Use [Emotion and Decision Making](https://doi.org/10.1146/annurev-psych-010213-115043) as background, not evidence about a specific buyer.
+
+## Documented methods
+
+Use M02 for the decision in context, M03 for emotion as a lens, and M04 for mapping the offer to the buyer's priorities in the [method library](../../references/method-library.md). Do not treat any of them as evidence about this audience.
