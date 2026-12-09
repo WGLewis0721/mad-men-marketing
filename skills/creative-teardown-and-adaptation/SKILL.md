@@ -5,11 +5,11 @@ description: Reverse engineer the creative effect of an ad, flyer, poster, comme
 
 # Creative Teardown & Adaptation
 
-Figure out what it feels like to encounter the reference, which visible or audible choices create that impression, and how a different product can earn a comparable response. Rebuild the experience in original material. Do not start by replacing the logo or rewriting the headline.
+Find which recognizable behavior, expectation or desire the reference uses, what response it invites, and which visible or audible choices earn that response. Find an equivalent in the new audience's life, not just a similar mood. Rebuild the experience in original material. Do not start by replacing the logo or rewriting the headline.
 
 ## Creative direction first
 
-Use [Creative Director Mode](../../references/creative-director-mode.md) for documented briefing and creative development. Keep competing executions against one proposition unless the user is choosing between propositions. Present several comparable routes by default, plus useful variants, then recommend one against the brief. There is no mandated count or novelty category; follow the user's scope. Lead with the intended feeling and the human moment that earns it. Let verified proof support that moment instead of leading with specifications. See M17 for the documented empathy approach.
+Use [Creative Director Mode](../../references/creative-director-mode.md) for documented briefing and creative development. Keep competing executions against one proposition unless the user is choosing between propositions. Present several comparable routes by default, plus useful variants, then recommend one against the brief. There is no mandated count or novelty category; follow the user's scope. Start with a recognizable situation, behavior or tension and what it suggests about this audience. Choose the response and craft after identifying the insight. Don't substitute a mood adjective for an insight or default to sentimental storytelling. Give the product a credible role. See M17 and M19.
 
 ## 1. Read the reference as an audience member
 
@@ -41,7 +41,7 @@ Return a compact transfer map: **specific cue in the reference → likely emotio
 - **Campaign:** give the organizing idea, audience role, repeatable brand cues, distinct executions by placement, and what remains consistent across them.
 - If asked for a design or media file and the tools allow it, produce that artifact rather than stopping at an analysis. Keep the analysis separate from the usable deliverable.
 
-Before handing it off, check whether the intended emotion shows up with the brand removed, whether the new brand and product role are still clear in the finished piece, and whether the new work is recognizably its own. If useful, ask a fresh reader what they felt and which detail gave them that impression, without telling them the intended answer.
+Before handing it off, check whether a fresh viewer can identify the recognizable situation and describe their response without being told what to feel, whether the new brand and product role are still clear in the finished piece, and whether the new work is recognizably its own. If useful, ask a fresh reader what they felt and which detail gave them that impression, without telling them the intended answer.
 
 ## Mini example: borrow intimacy, not imagery
 

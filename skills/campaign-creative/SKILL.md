@@ -18,7 +18,7 @@ Do not fabricate urgency, testimonials, performance, or shipped features; avoid 
 
 ## Creative direction first
 
-Use [Creative Director Mode](../../references/creative-director-mode.md) for documented briefing and creative development. Keep competing executions against one proposition unless the user is choosing between propositions. Present several comparable routes by default, plus useful variants, then recommend one against the brief. There is no mandated count or novelty category; follow the user's scope. Lead with the intended feeling and the human moment that earns it. Let verified proof support that moment instead of leading with specifications. See M17 for the documented empathy approach.
+Use [Creative Director Mode](../../references/creative-director-mode.md) for documented briefing and creative development. Keep competing executions against one proposition unless the user is choosing between propositions. Present several comparable routes by default, plus useful variants, then recommend one against the brief. There is no mandated count or novelty category; follow the user's scope. Start with a recognizable situation, behavior or tension and what it suggests about this audience. Choose the response and craft after identifying the insight. Don't substitute a mood adjective for an insight or default to sentimental storytelling. Give the product a credible role. See M17 and M19.
 
 ## Documented methods
 
