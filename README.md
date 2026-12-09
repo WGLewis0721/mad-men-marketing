@@ -35,4 +35,4 @@ Before developing material, choose a documented method that fits the buyer's obs
 
 ## Make the approved creative
 
-Use [Ad Production](skills/ad-production/SKILL.md) and the [production tool stack](production/README.md) to choose a maker. Seven upstream skill repositories are bundled as optional, pinned submodules. Nothing is installed, posted, or bought automatically.
+Use [Ad Production](skills/ad-production/SKILL.md) and the [account-free production guide](production/README.md) to make approved concepts with local open-source tools. The repo includes an editable SVG and a local export smoke test. The pinned upstream source repos are optional; use your OS packages for the tools. No SaaS account, API key, or internet connection is required after setup.

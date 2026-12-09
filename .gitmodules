@@ -1,21 +1,24 @@
-[submodule "anthropic-design"]
-	path = upstream/anthropic-design
-	url = https://github.com/anthropics/skills.git
-[submodule "hyperframes"]
-	path = upstream/hyperframes
-	url = https://github.com/heygen-com/hyperframes.git
+[submodule "gimp"]
+	path = upstream/gimp
+	url = https://github.com/GNOME/gimp.git
+[submodule "imagemagick"]
+	path = upstream/imagemagick
+	url = https://github.com/ImageMagick/ImageMagick.git
+[submodule "ffmpeg"]
+	path = upstream/ffmpeg
+	url = https://github.com/FFmpeg/FFmpeg.git
+[submodule "kdenlive"]
+	path = upstream/kdenlive
+	url = https://github.com/KDE/kdenlive.git
+[submodule "blender"]
+	path = upstream/blender
+	url = https://github.com/blender/blender.git
+[submodule "scribus"]
+	path = upstream/scribus
+	url = https://github.com/scribusproject/scribus.git
+[submodule "inkscape"]
+	path = upstream/inkscape
+	url = https://gitlab.com/inkscape/inkscape.git
 [submodule "marketing-skills"]
 	path = upstream/marketing-skills
 	url = https://github.com/coreyhaines31/marketingskills.git
-[submodule "remotion-skills"]
-	path = upstream/remotion-skills
-	url = https://github.com/remotion-dev/skills.git
-[submodule "higgsfield-skills"]
-	path = upstream/higgsfield-skills
-	url = https://github.com/higgsfield-ai/skills.git
-[submodule "adobe-skills"]
-	path = upstream/adobe-skills
-	url = https://github.com/adobe/skills.git
-[submodule "canva-skills"]
-	path = upstream/canva-skills
-	url = https://github.com/canva-sdks/canva-skills.git

@@ -1,22 +1,19 @@
 ---
 name: ad-production
-description: Turn approved campaign concepts into editable flyers, images, Facebook posts or ads, motion graphics, and finished TikTok or other videos using the pinned Mad Men production tools.
+description: Turn approved campaign concepts into editable flyers, photo edits, Facebook posts or ads, motion graphics, and finished TikTok videos using only local open-source tools.
 ---
 
 # Ad Production
 
-Use after creative directions exist. If the user hasn't selected a direction and asks to see concepts, use [Campaign Creative](../campaign-creative/SKILL.md) and make the requested slate; don't replace three concepts with three exports of the same design. Make full deliverables for the concepts the user asks to produce.
+Use after creative directions exist. If the user wants concepts first, use [Campaign Creative](../campaign-creative/SKILL.md). Make the concepts the user wants produced rather than replacing their slate with resizes of one design.
 
-## Decide what must ship
+## Ship actual work
 
-Record the chosen concept, variant, requested platform and placement, the actual file or editable link needed, source media, verified product proof, and licensing constraints. Distinguish organic posts from paid ads and existing-footage edits from generated footage. If the user only wants production, avoid redoing strategy.
+Identify the chosen creative route, deliverable and placement, product proof, approved sources, and export requirements. Read the [local production guide](../../production/README.md) and choose one primary tool. Use only locally available tools, assets and fonts. Do not route to cloud editors or paid renderers, use API keys or accounts, fetch hidden dependencies during a render, or upload, publish, schedule, or spend.
 
-## Route and make
+- **Graphic design and static social:** create the master as an editable SVG; use Inkscape for layout, rendering and vector export. Package assets, preserve editable type and groups, and inspect the actual crop at phone size. Use Scribus for print-shop workflows if bleed, color management or PDF/X is required.
+- **Photo editing:** use GIMP for layered edits, masking, color correction and compositing; preserve XCF plus originals. Use ImageMagick for repeatable batch crops, resize, levels or conversion. Inspect mask edges, color and contrast at actual size. Don't edit away real product limitations or invent before-and-after proof.
+- **Motion and video:** use a local Blender project for motion design, Kdenlive to edit supplied footage, or FFmpeg for deterministic cuts, overlays and export. Hand over the editable project, assets, captions and a playable MP4 where requested. Check dimensions, duration, legibility, audio synchronization and playback. Use local recordings or approved supplied assets; do not promise generated footage or a voice model if none is available.
+- **Facebook and TikTok:** write channel-appropriate copy and ship an asset plus caption/CTA. Paid ads additionally get primary text, headline and named variants. Adapt layout for the placement; no publishing, live campaign setup, or ad spend.
 
-- Read the [production guide](../../production/README.md) and [pinned sources](../../production/upstreams.lock.json). Pick one primary maker and only the supporting skills needed.
-- **Motion and edited video:** use Remotion for timeline-driven motion graphics or HyperFrames for footage edits and captions. Review timing, continuity, speech intelligibility, safe placement for captions and product proof, and audio/asset rights. Export a playable MP4 and keep the editable project when available. Generate footage only when wanted and authorized.
-- **Flyers and social graphics:** build an editable Canva/Adobe design where available. Check headline distance, mobile legibility, margins and crops, and the CTA. For print use the printer's bleed and export requirements; hand off the print PDF and editable source when supported. For social export the needed PNG/JPG and write the accompanying copy separately.
-- **Photo work:** route real product imagery to the Adobe edit skill that matches the task. Check edges, skin and texture where relevant, color consistency, and whether the edit misrepresents the actual result or product.
-- **Facebook organic, paid, and TikTok:** choose the organic social or paid creative skill for copy. Return the placement-ready asset plus caption; for paid add primary text, headline, CTA, and variant labels. Check current official specs for the exact placement before export. No posting, paid launch, or spend is implied by the request to make assets.
-
-Preview the file or live editable result before delivery. Flag which artifacts are actual exports, which are editable drafts, and which are specs only. If a provider isn't connected or a paid render needs permission, use an available approved path or finish a review-ready handoff; never report a script as a rendered video. Do not upload private assets to a new service, publish, schedule, create live campaigns, or incur charges without the required authorization.
+Check the necessary binaries first. If a tool is missing, use another installed local option or hand back the editable SVG, project spec, or timeline as a clearly labeled partial result. Never call a draft a rendered asset. For a quick proof, see the included offline smoke test.

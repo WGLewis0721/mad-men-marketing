@@ -1,37 +1,68 @@
 {
-  "version": 1,
+  "version": 2,
   "checkedOn": "2026-12-09",
-  "note": "Stars and forks are repo-wide GitHub activity signals, not counts of installs or usage. Entries list the skill paths verified at the pinned revisions. No automatic install or execution.",
+  "note": "Optional source-only pins. Local software installed separately from official packages. No account or network needed to produce media after local setup. Popularity numbers count stars and forks, not production usage.",
   "repos": [
     {
-      "id": "anthropic-design",
-      "repo": "https://github.com/anthropics/skills",
-      "path": "upstream/anthropic-design",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "checkedLastPush": "2026-12-04T17:29:03Z",
-      "githubStars": 206288,
-      "githubForks": 24147,
-      "role": "Original poster/flyer composition",
-      "license": "skill-specific; check canvas-design/LICENSE.txt",
-      "skills": [
-        "skills/canvas-design/SKILL.md"
-      ]
+      "id": "gimp",
+      "repo": "https://github.com/GNOME/gimp",
+      "path": "upstream/gimp",
+      "commit": "b925f26a59e592750677885568b5cae29fa84c76",
+      "role": "Layered photo editing",
+      "githubStars": 6653,
+      "githubForks": 936
     },
     {
-      "id": "hyperframes",
-      "repo": "https://github.com/heygen-com/hyperframes",
-      "path": "upstream/hyperframes",
-      "commit": "e13cd59d410cae63cd22e0dc73d1b3d70cf77e35",
-      "checkedLastPush": "2026-12-09T18:34:56Z",
-      "githubStars": 97887,
-      "githubForks": 9351,
-      "role": "Footage editing, recuts, captions and HTML motion/MP4",
-      "license": "Apache-2.0",
-      "skills": [
-        "skills/hyperframes/SKILL.md",
-        "skills/media-use/SKILL.md",
-        "skills/hyperframes-cli/SKILL.md"
-      ]
+      "id": "imagemagick",
+      "repo": "https://github.com/ImageMagick/ImageMagick",
+      "path": "upstream/imagemagick",
+      "commit": "f829418ddcca130e684c2c72f1fb84358a4fc863",
+      "role": "Local raster CLI",
+      "githubStars": 18053,
+      "githubForks": 1735
+    },
+    {
+      "id": "ffmpeg",
+      "repo": "https://github.com/FFmpeg/FFmpeg",
+      "path": "upstream/ffmpeg",
+      "commit": "e482e5b42091e2390b3756291217e6465c3895bf",
+      "role": "Local video and audio CLI",
+      "githubStars": 69137,
+      "githubForks": 14924
+    },
+    {
+      "id": "kdenlive",
+      "repo": "https://github.com/KDE/kdenlive",
+      "path": "upstream/kdenlive",
+      "commit": "5a9ae2e507a9bfa01074144b6a312e5a2e3ebb90",
+      "role": "Editable video timeline",
+      "githubStars": 6283,
+      "githubForks": 604
+    },
+    {
+      "id": "blender",
+      "repo": "https://github.com/blender/blender",
+      "path": "upstream/blender",
+      "commit": "7cef27c1db2ecb698f401f5e8f7c82ffb1b6da51",
+      "role": "Editable motion graphics",
+      "githubStars": 23301,
+      "githubForks": 3830
+    },
+    {
+      "id": "scribus",
+      "repo": "https://github.com/scribusproject/scribus",
+      "path": "upstream/scribus",
+      "commit": "bd7909c7f8685780da77487607352851d710c4b4",
+      "role": "Print layout and PDF/X",
+      "githubStars": 665,
+      "githubForks": 152
+    },
+    {
+      "id": "inkscape",
+      "repo": "https://gitlab.com/inkscape/inkscape",
+      "path": "upstream/inkscape",
+      "commit": "83672522ffe0a0246d5aa48015ae6847e236e570",
+      "role": "Editable vector layout; official source"
     },
     {
       "id": "marketing-skills",
@@ -41,79 +72,11 @@
       "checkedLastPush": "2026-12-09T07:50:41Z",
       "githubStars": 65382,
       "githubForks": 9724,
-      "role": "Organic Facebook/TikTok and paid Meta creative",
+      "role": "Local copywriting reference only; no tool integrations",
       "license": "MIT",
       "skills": [
         "skills/social/SKILL.md",
-        "skills/ad-creative/SKILL.md",
-        "skills/ads/SKILL.md"
-      ]
-    },
-    {
-      "id": "remotion-skills",
-      "repo": "https://github.com/remotion-dev/skills",
-      "path": "upstream/remotion-skills",
-      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
-      "checkedLastPush": "2026-12-07T10:56:44Z",
-      "githubStars": 9065,
-      "githubForks": 1028,
-      "role": "Programmatic motion design, captioned compositions and render",
-      "license": "No repository-root license identified; check skill terms and Remotion renderer licensing",
-      "skills": [
-        "skills/remotion-best-practices/SKILL.md",
-        "skills/remotion-captions/SKILL.md",
-        "skills/remotion-render/SKILL.md"
-      ]
-    },
-    {
-      "id": "higgsfield-skills",
-      "repo": "https://github.com/higgsfield-ai/skills",
-      "path": "upstream/higgsfield-skills",
-      "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
-      "checkedLastPush": "2026-12-06T02:43:52Z",
-      "githubStars": 2169,
-      "githubForks": 383,
-      "role": "Optional generation of footage or product images",
-      "license": "MIT for skill repo; service terms apply",
-      "skills": [
-        "higgsfield-generate/SKILL.md",
-        "higgsfield-product-photoshoot/SKILL.md",
-        "higgsfield-faceless-video/SKILL.md"
-      ]
-    },
-    {
-      "id": "adobe-skills",
-      "repo": "https://github.com/adobe/skills",
-      "path": "upstream/adobe-skills",
-      "commit": "fcf4dcb5a02b58e4e1fb14ffb7f18862a5f0c0c0",
-      "checkedLastPush": "2026-12-09T14:50:25Z",
-      "githubStars": 347,
-      "githubForks": 108,
-      "role": "Photo cutouts, portrait retouching, batch edits, audio cleanup and quick cuts",
-      "license": "Apache-2.0",
-      "skills": [
-        "plugins/creative-cloud/adobe-for-creativity/skills/adobe-batch-edit-photos/SKILL.md",
-        "plugins/creative-cloud/adobe-for-creativity/skills/adobe-product-photo-cutout/SKILL.md",
-        "plugins/creative-cloud/adobe-for-creativity/skills/adobe-retouch-portraits/SKILL.md",
-        "plugins/creative-cloud/adobe-for-creativity/skills/adobe-cleanup-audio/SKILL.md",
-        "plugins/creative-cloud/adobe-for-creativity/skills/adobe-edit-quick-cut/SKILL.md"
-      ]
-    },
-    {
-      "id": "canva-skills",
-      "repo": "https://github.com/canva-sdks/canva-skills",
-      "path": "upstream/canva-skills",
-      "commit": "48588a14bb4910377c36b57406b69b59e7896259",
-      "checkedLastPush": "2026-12-09T06:38:05Z",
-      "githubStars": 194,
-      "githubForks": 52,
-      "role": "Editable flyers and social graphics",
-      "license": "Apache-2.0",
-      "skills": [
-        "plugins/canva/skills/canva-create-flyer/SKILL.md",
-        "plugins/canva/skills/canva-edit-design/SKILL.md",
-        "plugins/canva/skills/canva-resize-for-social-media/SKILL.md",
-        "plugins/canva/skills/canva-social-media-campaign/SKILL.md"
+        "skills/ad-creative/SKILL.md"
       ]
     }
   ]
