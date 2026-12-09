@@ -19,3 +19,5 @@ Do not fabricate urgency, testimonials, performance, or shipped features; avoid 
 ## Documented methods
 
 Use the [media playbook](../../references/media-playbook.md) to choose a format and point of view. Use M10 for video, M09 for audio, and M12 for claims in the [method library](../../references/method-library.md). Add the chosen method ID and reference to the private creative brief, not the published copy.
+
+When a specific reference drives the brief, start with [Creative Teardown & Adaptation](../creative-teardown-and-adaptation/SKILL.md) to isolate what to borrow before developing the asset.

@@ -17,6 +17,8 @@ Use a method to decide what to do, a production convention to make the work read
 | M11 | [Microsoft Research: Online Experimentation at Microsoft](https://www.microsoft.com/en-us/research/publication/online-experimentation-at-microsoft/) · research from experiment practitioners | State a hypothesis, choose the outcome ahead of time, isolate the change, and use randomization when practical. | Low traffic or confounded variants do not establish causality. |
 | M12 | [FTC: Advertising Substantiation Policy Statement](https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation) · U.S. regulator | Check both explicit and implied objective claims against evidence before publishing. | Do not substitute an agency example, award, or invented testimonial for claim support. |
 
+| M13 | [Pixar in a Box: Visual Language](https://www.khanacademy.org/computing/pixar/storytelling/visual-language) · studio-created lessons | Analyze how framing, composition, line, shape, and tone direct attention and support story; distinguish the visual choice from your reading of it. | Visual craft principles don't prove a viewer's emotional or subconscious response. |
+
 ## Source record
 
 In strategy or creative notes, capture: **audience and decision → observed evidence → method ID and move borrowed → original execution choice → proof or open hypothesis → test**.
