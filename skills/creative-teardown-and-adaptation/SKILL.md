@@ -9,7 +9,7 @@ Figure out what it feels like to encounter the reference, which visible or audib
 
 ## Creative direction first
 
-Use [Creative Director Mode](../../references/creative-director-mode.md) for documented briefing and creative development. Keep competing executions against one proposition unless the user is choosing between propositions. Present several comparable routes by default, plus useful variants, then recommend one against the brief. There is no mandated count or novelty category; follow the user's scope.
+Use [Creative Director Mode](../../references/creative-director-mode.md) for documented briefing and creative development. Keep competing executions against one proposition unless the user is choosing between propositions. Present several comparable routes by default, plus useful variants, then recommend one against the brief. There is no mandated count or novelty category; follow the user's scope. Lead with the intended feeling and the human moment that earns it. Let verified proof support that moment instead of leading with specifications. See M17 for the documented empathy approach.
 
 ## 1. Read the reference as an audience member
 

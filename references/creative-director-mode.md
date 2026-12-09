@@ -6,6 +6,12 @@ This workflow uses documented agency briefing and advertising concept developmen
 
 Use the [IPA and BetterBriefs agency briefing guide](https://ipa.co.uk/knowledge/documents/the-best-way-for-a-client-to-brief-an-agency/) (M15). Confirm the business or communications objective, priority audience, what needs to change for them, the single message to land, support for the message, and any mandatories. Use the information already supplied. Flag a missing fact that changes the core proposition rather than passing it off as research. If asked for creative now, work from stated assumptions and keep them outside the publishable copy.
 
+## Lead with the feeling
+
+Use [Ipsos's creative empathy guidance](https://www.ipsos.com/en-us/future/why-understanding-and-empathy-inspire-better-ads) (M17): start from the audience's real-life context, a tension they can recognize, and what they expect to happen. Choose what the viewer is meant to feel or want, in their own terms: relief, pride, desire, affection, amusement, or another response that fits. Treat it as a creative intention, not a prediction or diagnosis. If the audience evidence is thin, label the emotional premise as a hypothesis in the notes.
+
+Make that feeling visible or audible through the point of view, a situation, a character's action, juxtaposition, performance, image, or sound. Give the product a credible role in the change or payoff. Product facts, proof and the CTA support the appeal; don't make a feature list, a technical explanation, or a scorecard the creative lead. Consider a demonstration as a way to make the feeling tangible, not a substitute for it. A funny scene or moving story isn't enough if no one can connect it to the brand. The words "left brain" and "right brain" are shorthand for modes of work here, not claims about brain hemispheres.
+
 ## 2. Develop alternative concepts
 
 Develop several different creative concepts against the brief. A concept is the central idea that communicates the proposition; an execution is how it appears in a specific film, poster, or other placement. Use M05/M13 for story and visual language, M07/M09 for an audio or TV execution, or M10 when developing a YouTube ad. M14 can support idea generation and selection, but it is a general design practice, not a prescribed ad formula. Do not force concept counts, novelty levels, or categories onto the work. Follow a count the user gives; otherwise offer a manageable slate with enough meaningful options to make the decision.
@@ -23,7 +29,7 @@ Show each route at similar fidelity so one doesn't win just because it looks mor
 
 ## 4. Review and develop the selected route
 
-Review against what the brief calls for. For each route, ask what a fresh viewer understands, what they feel and why, whether they recall the right brand and product proof, and whether they know the next action. Recommend a route with the specific creative reason it fits, but leave the choice to the decision-maker. If early audience testing is useful, compare at the same level of finish and make the question being tested explicit. A creative opinion, board review, or small qualitative test is not proof of sales. Use [Message Testing](../skills/message-testing/SKILL.md) for a test plan and [Ad Production](../skills/ad-production/SKILL.md) to make the selected execution.
+Review the emotional response first, then check it against what the brief calls for. For each route, ask what a fresh viewer understands, what they feel and why, whether they recall the right brand and product proof, and whether they know the next action. Recommend a route with the specific creative reason it fits, but leave the choice to the decision-maker. If early audience testing is useful, compare at the same level of finish and make the question being tested explicit. A creative opinion, board review, or small qualitative test is not proof of sales. Use [Message Testing](../skills/message-testing/SKILL.md) for a test plan and [Ad Production](../skills/ad-production/SKILL.md) to make the selected execution.
 
 ## Worked example: the same promise, different executions
 
