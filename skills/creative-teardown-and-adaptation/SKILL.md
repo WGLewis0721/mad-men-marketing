@@ -9,7 +9,7 @@ Figure out what it feels like to encounter the reference, which visible or audib
 
 ## Creative direction first
 
-When asked to create or ideate, run [Creative Director Mode](../../references/creative-director-mode.md) before narrowing to a format or optimizing copy. Product facts and audience evidence are raw material; the first pass should find genuinely different ideas, not rearrange the feature list. Then make the strongest idea in the requested medium.
+When asked to create or ideate, run [Creative Director Mode](../../references/creative-director-mode.md) before narrowing to a format or optimizing copy. Product facts and audience evidence are raw material; the first pass should find genuinely different ideas, not rearrange the feature list. Then create a comparable slate in the requested medium: three distinct concepts and two meaningful variants inside each by default. Recommend one while showing the others. A single execution is appropriate when the user specifically asks for one.
 
 ## 1. Read the reference as an audience member
 

@@ -17,9 +17,13 @@ Generate at least three territories that differ in their central idea, not just 
 
 Include one route safe enough to run tomorrow, one unexpected but plausible, and one that initially feels too strange. Give the weird one a fair hearing. Resist ranking, feasibility scoring, and polishing until the territories are meaningfully different. These moves adapt M05, M13 and M14 in the [method library](method-library.md); they're starting points, not mandatory tropes.
 
-## 3. Make a call, then make the thing
+## 3. Make a slate the creative director can choose from
 
-Pick the idea you would defend to a creative director. Name the concrete detail that tipped the choice. Build it as the actual spot, poster, flyer, landing page, audio script, or campaign requested. Give enough detail to see or hear it: the specific image, words, perspective, rhythm, and product reveal or demonstration. If the user asks for an artifact and tools permit, create it. Lead with the work; put context or rejected routes after it unless the user asks for a critique first.
+Default to **three distinct concepts with two meaningful variants per concept**, unless the user asks for a different count or explicitly wants a single execution. Keep the product brief and objective constant, but give each concept a different story premise, vantage point or emotional route and a different payoff. Changing the headline, color, or opening shot alone does not create a new concept. If the work is non-narrative, give each concept a different visual or persuasive idea.
+
+- **Each concept must be a usable proof of concept.** Give it a name, a one-line pitch, and the actual artifact or a review-ready version at comparable fidelity. A video needs a playable script or timed storyboard; a flyer needs copy, hierarchy, CTA, and layout direction; a campaign needs an organizing idea and sample executions. If asked for files and tools permit, make the requested files rather than stopping at briefs. When final assets aren't feasible, still supply complete, comparable scripts, layouts, or briefs and label their fidelity honestly.
+- **Two variants within each concept.** Keep its central idea recognizable; change a substantive variable such as the narrator, hook, emotional intensity, visual treatment, reveal, or proof. State what changes and show the resulting beat, line, layout, or treatment. Don't duplicate all the common material just to inflate the count.
+- **Recommend, then let the user choose.** Lead with the slate. Pick the route you'd run first, point to the concrete detail that makes it strongest, and describe when another route would be preferable. Don't treat a recommendation as a selection made on the user's behalf, and don't quietly abandon the other proofs of concept.
 
 ## 4. Apply the truth and taste pass
 
@@ -33,4 +37,4 @@ Fact: a detailing app pairs a before photo with an after photo from the same ang
 - **Unexpected:** Shoot it like a sports replay. The camera freezes on one overlooked seam, then the “replay” shows the dirt that was there before.
 - **Strange:** Give two otherwise identical doors opposite soundtracks. One creaks with gritty Foley; the other is quiet except for the closing latch. The two matched photos reveal why the split existed.
 
-I'd make the **sports replay** first: freezing on the seam gives the viewer a place to look and turns an invisible detail into the payoff. Finish on the actual side-by-side photos, not on an invented cleanliness score.
+**Recommendation:** Run the sports replay first. Freezing on the seam gives the viewer a place to look and makes an invisible detail the payoff. Finish on the actual side-by-side photos, not an invented cleanliness score. In a real brief, develop all three routes into comparable ads. For the sports replay, one variant could use a play-by-play voice while another uses only grease-pencil markings and the sound of the work. Those are variants of the replay, not two new concepts.
