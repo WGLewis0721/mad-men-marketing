@@ -1,0 +1,21 @@
+[submodule "anthropic-design"]
+	path = upstream/anthropic-design
+	url = https://github.com/anthropics/skills.git
+[submodule "hyperframes"]
+	path = upstream/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+[submodule "marketing-skills"]
+	path = upstream/marketing-skills
+	url = https://github.com/coreyhaines31/marketingskills.git
+[submodule "remotion-skills"]
+	path = upstream/remotion-skills
+	url = https://github.com/remotion-dev/skills.git
+[submodule "higgsfield-skills"]
+	path = upstream/higgsfield-skills
+	url = https://github.com/higgsfield-ai/skills.git
+[submodule "adobe-skills"]
+	path = upstream/adobe-skills
+	url = https://github.com/adobe/skills.git
+[submodule "canva-skills"]
+	path = upstream/canva-skills
+	url = https://github.com/canva-sdks/canva-skills.git
