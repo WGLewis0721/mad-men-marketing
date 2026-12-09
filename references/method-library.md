@@ -19,6 +19,8 @@ Use a method to decide what to do, a production convention to make the work read
 
 | M13 | [Pixar in a Box: Visual Language](https://www.khanacademy.org/computing/pixar/storytelling/visual-language) · studio-created lessons | Analyze how framing, composition, line, shape, and tone direct attention and support story; distinguish the visual choice from your reading of it. | Visual craft principles don't prove a viewer's emotional or subconscious response. |
 
+| M14 | [IDEO.org: Brainstorm Rules](https://www.designkit.org/methods/brainstorm-rules.html) and [Design Council: Framework for Innovation](https://www.designcouncil.org.uk/resources/framework-for-innovation) · practitioner methods | Defer judgment and welcome wild ideas in the divergent pass; select and refine separately. Mad Men adapts that separation to creative direction. | A workshop technique gives permission to explore; it does not prove that novelty improves sales. |
+
 ## Source record
 
 In strategy or creative notes, capture: **audience and decision → observed evidence → method ID and move borrowed → original execution choice → proof or open hypothesis → test**.

@@ -7,6 +7,10 @@ description: Turn a product brief or feature list into aspiration-led marketing 
 
 Make the customer the protagonist. Show the person they want to be in one recognizable moment. Give the product one specific job that helps make the moment possible. Use the Apple-style storytelling principle, not Apple’s slogans, visuals, or voice.
 
+## Creative direction first
+
+When asked to create or ideate, run [Creative Director Mode](../../references/creative-director-mode.md) before narrowing to a format or optimizing copy. Product facts and audience evidence are raw material; the first pass should find genuinely different ideas, not rearrange the feature list. Then make the strongest idea in the requested medium.
+
 ## Inputs
 
 Use the product and its verified capabilities, one audience, the channel, and the next action. Prefer customer interviews, reviews, support language, and observed behavior to invented personas. Mark any inferred desire as a hypothesis; never fake quotes or proof. If the evidence is thin, draft under one stated assumption and offer one question that could validate it.

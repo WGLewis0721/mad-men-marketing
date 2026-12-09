@@ -1,4 +1,4 @@
-# Marketing Skills
+# Mad Men Marketing
 
 Seven standalone skills for research, brand positioning, creative, and validation. Each lives in its own folder with a `SKILL.md`. This repo does not install anything automatically.
 
@@ -17,6 +17,12 @@ For a new product, work left to right. For an existing brief, start where you ar
 For any agent, say: “Read `skills/<name>/SKILL.md` and apply it to this brief: …” You can also paste the file into a chat. For tools that support native skills, install the chosen folder using that tool's setup. Don't assume that storing a folder here installs it in an agent.
 
 Carry five facts between skills: audience and situation, observed evidence, the leading hypothesis, verified product proof, and the desired next action. Never put private research, customer identifiers, or credentials in this repository.
+
+## Start with the creative, not the build
+
+Give the agent a product, real audience material, or a reference. For a creative assignment it should act like a creative director: make bold, distinct ideas and choose one with taste before auditing it for truth, fit, and feasibility. Research and testing stay available, but they are not the creative brief's default output.
+
+> Use [Creative Director Mode](references/creative-director-mode.md). Here's the product and what we know about the buyer. Find three genuinely different ideas, choose the one you would actually put your name on, and make the ad. Ground the claims afterward; don't give me a build plan.
 
 ## Documented methods and media references
 

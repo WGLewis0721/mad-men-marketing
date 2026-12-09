@@ -7,6 +7,10 @@ description: Reverse engineer the creative effect of an ad, flyer, poster, comme
 
 Figure out what it feels like to encounter the reference, which visible or audible choices create that impression, and how a different product can earn a comparable response. Rebuild the experience in original material. Do not start by replacing the logo or rewriting the headline.
 
+## Creative direction first
+
+When asked to create or ideate, run [Creative Director Mode](../../references/creative-director-mode.md) before narrowing to a format or optimizing copy. Product facts and audience evidence are raw material; the first pass should find genuinely different ideas, not rearrange the feature list. Then make the strongest idea in the requested medium.
+
 ## 1. Read the reference as an audience member
 
 - Gather the reference and the target product, audience, medium, verified product proof, and desired next action. If the brief is thin, proceed with a clearly labeled assumption as long as it doesn't require invented product facts. A print ad can become a video, or vice versa, if the requested effect survives.

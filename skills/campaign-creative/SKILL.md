@@ -16,6 +16,10 @@ For video, write what viewers see, hear, and read. For a landing page, pair a di
 
 Do not fabricate urgency, testimonials, performance, or shipped features; avoid shame and hidden terms. In high-stakes or child-related contexts, address the responsible decision-maker and only use substantiated claims.
 
+## Creative direction first
+
+When asked to create or ideate, run [Creative Director Mode](../../references/creative-director-mode.md) before narrowing to a format or optimizing copy. Product facts and audience evidence are raw material; the first pass should find genuinely different ideas, not rearrange the feature list. Then make the strongest idea in the requested medium.
+
 ## Documented methods
 
 Use the [media playbook](../../references/media-playbook.md) to choose a format and point of view. Use M10 for video, M09 for audio, and M12 for claims in the [method library](../../references/method-library.md). Add the chosen method ID and reference to the private creative brief, not the published copy.
