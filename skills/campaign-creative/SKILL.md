@@ -1,0 +1,17 @@
+---
+name: campaign-creative
+description: Turn an established message and proof into channel-ready ads, landing pages, and launch assets using the right creative technique for the buyer's obstacle.
+---
+
+# Campaign Creative
+
+Begin with one audience, one motive, one belief to change, one verified proof point, and one requested action. If missing, state the draft assumptions or route to the appropriate strategy skill rather than making claims up.
+
+- For an aspiration or emotional transformation, use Show the Change.
+- For doubt about how it works, use a product demonstration with a visible payoff.
+- For trust or switching risk, show real evidence or a low-commitment next step.
+- For confusion, explain the offer, costs, and next step plainly.
+
+For video, write what viewers see, hear, and read. For a landing page, pair a distinct lead with a one-sentence explanation, proof, and proportional CTA. For launch copy, make the offer and next action easy to find. Deliver only the formats requested. Keep hypothesis and rationale separate from publishable copy.
+
+Do not fabricate urgency, testimonials, performance, or shipped features; avoid shame and hidden terms. In high-stakes or child-related contexts, address the responsible decision-maker and only use substantiated claims.
