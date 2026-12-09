@@ -18,7 +18,7 @@ Do not fabricate urgency, testimonials, performance, or shipped features; avoid 
 
 ## Creative direction first
 
-When asked to create or ideate, run [Creative Director Mode](../../references/creative-director-mode.md) before narrowing to a format or optimizing copy. Product facts and audience evidence are raw material; the first pass should find genuinely different ideas, not rearrange the feature list. Then create a comparable slate in the requested medium: three distinct concepts and two meaningful variants inside each by default. Recommend one while showing the others. A single execution is appropriate when the user specifically asks for one.
+Use [Creative Director Mode](../../references/creative-director-mode.md) for documented briefing and creative development. Keep competing executions against one proposition unless the user is choosing between propositions. Present several comparable routes by default, plus useful variants, then recommend one against the brief. There is no mandated count or novelty category; follow the user's scope.
 
 ## Documented methods
 

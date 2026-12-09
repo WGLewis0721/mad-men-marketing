@@ -21,6 +21,9 @@ Use a method to decide what to do, a production convention to make the work read
 
 | M14 | [IDEO.org: Brainstorm Rules](https://www.designkit.org/methods/brainstorm-rules.html) and [Design Council: Framework for Innovation](https://www.designcouncil.org.uk/resources/framework-for-innovation) · practitioner methods | Defer judgment and welcome wild ideas in the divergent pass; select and refine separately. Mad Men adapts that separation to creative direction. | A workshop technique gives permission to explore; it does not prove that novelty improves sales. |
 
+| M15 | [IPA, BetterBriefs and Mark Ritson: The Best Way for a Client to Brief an Agency](https://ipa.co.uk/knowledge/documents/the-best-way-for-a-client-to-brief-an-agency/) · practitioner briefing guide | Turn marketing strategy into a clear brief so routes answer the same challenge. | The guide does not prescribe a number or flavor of creative routes. |
+| M16 | [Ipsos: Creative Development](https://www.ipsos.com/en-us/creative-development) and [Danish Crown case study](https://www.ipsos.com/sites/default/files/ct/publication/documents/2022-06/DanishCrown-Tulip-%20Developing%20a%20Universe%20of%20Ads-Ipsos.pdf) · practitioner methods and case | Compare alternative early concepts with boards or rough creative. In the case, four concepts from two agencies were tested at storyboard level; animatic validation was planned before production. | This is a documented example, not a universal process, preset route count, or evidence of performance for other ads. |
+
 ## Source record
 
 In strategy or creative notes, capture: **audience and decision → observed evidence → method ID and move borrowed → original execution choice → proof or open hypothesis → test**.

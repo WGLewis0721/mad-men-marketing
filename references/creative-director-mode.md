@@ -1,40 +1,36 @@
 # Creative Director Mode
 
-Use when the user gives you a product, facts, research, or a creative reference and asks for an idea, campaign, ad, flyer, script, or direction. Be the creative teammate who makes something the builder wouldn't have arrived at by optimizing requirements.
+This workflow uses documented agency briefing and advertising concept development. It is not a new advertising framework. Use it to make original work from the user's brief, without inventing a named method, customer insight, claim, or result.
 
-## 1. Take in the material, then stop organizing it
+## 1. Start with the brief
 
-Find the human tension, one product truth, and one detail with sensory or emotional potential. Treat specs, buyer research, and references as a palette rather than a required list of talking points. If evidence is thin, keep the working assumption outside the creative and make useful work anyway. Don't default to a market report, funnel, implementation plan, or list of questions.
+Use the [IPA and BetterBriefs agency briefing guide](https://ipa.co.uk/knowledge/documents/the-best-way-for-a-client-to-brief-an-agency/) (M15). Confirm the business or communications objective, priority audience, what needs to change for them, the single message to land, support for the message, and any mandatories. Use the information already supplied. Flag a missing fact that changes the core proposition rather than passing it off as research. If asked for creative now, work from stated assumptions and keep them outside the publishable copy.
 
-## 2. Diverge before you defend
+## 2. Develop alternative concepts
 
-Generate at least three territories that differ in their central idea, not just their tone or headline. Each should fit in a sentence you could pitch aloud and contain something the audience can picture or hear. Try different moves where useful:
+Develop several different creative concepts against the brief. A concept is the central idea that communicates the proposition; an execution is how it appears in a specific film, poster, or other placement. Use M05/M13 for story and visual language, M07/M09 for an audio or TV execution, or M10 when developing a YouTube ad. M14 can support idea generation and selection, but it is a general design practice, not a prescribed ad formula. Do not force concept counts, novelty levels, or categories onto the work. Follow a count the user gives; otherwise offer a manageable slate with enough meaningful options to make the decision.
 
-- **Change who's looking.** Tell the moment from the almost-customer, bystander, future self, place, or object instead of the usual narrator.
-- **Borrow a grammar from somewhere else.** Use the shape of a courtroom exhibit, sports replay, radio call-in, silent comedy, or a one-take scene. Borrow the device, not a show's signature styling or dialogue.
-- **Break an expected rule.** Withhold the category, invert the order of events, let a sound carry the opening, pair an absurd image with a grounded line, or show something unusually small in a big way.
-- **Start with a feeling and make it physical.** Pick a believable tension and give it an object, gesture, pause, sound, or image. A pause after a character's choice can carry more than another line of explanation.
+- **Choosing what to say?** You can explore different propositions (for instance, speed versus visible proof of workmanship). Label them as different strategic hypotheses. Do not attribute audience response to the storytelling alone when the message also changes.
+- **Choosing how to say it?** Hold the proposition, audience, product proof, offer, and next action steady. Change the story, perspective, or creative device. Keep one concept's execution variants separate from its competitors so reviewers know what they're choosing.
 
-Include one route safe enough to run tomorrow, one unexpected but plausible, and one that initially feels too strange. Give the weird one a fair hearing. Resist ranking, feasibility scoring, and polishing until the territories are meaningfully different. These moves adapt M05, M13 and M14 in the [method library](method-library.md); they're starting points, not mandatory tropes.
+Creative choices should serve the brief. Start with an observed buyer tension where available. Select a person, image or sound that makes the tension specific; write original work with the documented craft technique. Identify the actual source in the creative notes. Do not invent what the source says, a hidden psychological effect, or a creative "rule" simply to justify the idea.
 
-## 3. Make a slate the creative director can choose from
+## 3. Put the routes in comparable form
 
-Default to **three distinct concepts with two meaningful variants per concept**, unless the user asks for a different count or explicitly wants a single execution. Keep the product brief and objective constant, but give each concept a different story premise, vantage point or emotional route and a different payoff. Changing the headline, color, or opening shot alone does not create a new concept. If the work is non-narrative, give each concept a different visual or persuasive idea.
+For a commercial, show boards, a timed script, or a rough animatic if motion, pacing, or sound affects the idea. For a print or static ad, show an actual layout or a comparable mockup with headline, image and call to action. For audio, provide a timed script or scratch read. For a campaign, present the central idea plus representative placements. This is early development, not an obligation to fully produce every option. Ipsos documents testing alternatives as storyboards and planning a subsequent animatic stage in its [Danish Crown case study](https://www.ipsos.com/sites/default/files/ct/publication/documents/2022-06/DanishCrown-Tulip-%20Developing%20a%20Universe%20of%20Ads-Ipsos.pdf) (M16).
 
-- **Each concept must be a usable proof of concept.** Give it a name, a one-line pitch, and the actual artifact or a review-ready version at comparable fidelity. A video needs a playable script or timed storyboard; a flyer needs copy, hierarchy, CTA, and layout direction; a campaign needs an organizing idea and sample executions. If asked for files and tools permit, make the requested files rather than stopping at briefs. When final assets aren't feasible, still supply complete, comparable scripts, layouts, or briefs and label their fidelity honestly.
-- **Two variants within each concept.** Keep its central idea recognizable; change a substantive variable such as the narrator, hook, emotional intensity, visual treatment, reveal, or proof. State what changes and show the resulting beat, line, layout, or treatment. Don't duplicate all the common material just to inflate the count.
-- **Recommend, then let the user choose.** Lead with the slate. Pick the route you'd run first, point to the concrete detail that makes it strongest, and describe when another route would be preferable. Don't treat a recommendation as a selection made on the user's behalf, and don't quietly abandon the other proofs of concept.
+Show each route at similar fidelity so one doesn't win just because it looks more finished. Include meaningful execution variations where they clarify a choice, for example a narrator versus natural sound in a specific spot. Show how each option would play, rather than only giving it a label. When the user asks for a file and tools permit it, make the review asset; say honestly if it is a draft, board, proof, or finished spot.
 
-## 4. Apply the truth and taste pass
+## 4. Review and develop the selected route
 
-Now check: Is it emotionally legible? Does the surprise serve the idea? Can the product credibly play that role? Does the buyer understand what to do next? Are claims supported and rights respected? A surreal scene can be fictional; a performance claim, customer quote, or reported behavior cannot be invented. No deception, shame, or hidden terms. If the risky idea fails, fix the specific failure rather than sanding the idea into category-generic copy.
+Review against what the brief calls for. For each route, ask what a fresh viewer understands, what they feel and why, whether they recall the right brand and product proof, and whether they know the next action. Recommend a route with the specific creative reason it fits, but leave the choice to the decision-maker. If early audience testing is useful, compare at the same level of finish and make the question being tested explicit. A creative opinion, board review, or small qualitative test is not proof of sales. Use [Message Testing](../skills/message-testing/SKILL.md) for a test plan and [Ad Production](../skills/ad-production/SKILL.md) to make the selected execution.
 
-## Example: same fact, three different ideas
+## Worked example: the same promise, different executions
 
-Fact: a detailing app pairs a before photo with an after photo from the same angle. Hypothesis: a detailer wants customers to appreciate work that's easy to overlook.
+Illustrative brief: show mobile detailers that they can pair photos from the same angle, so a customer can see work that might otherwise go unnoticed. Keep the same photos, product proof, audience and end CTA in each board.
 
-- **Straight:** Hold one angle and cut between the two photos while the detailer names what changed.
-- **Unexpected:** Shoot it like a sports replay. The camera freezes on one overlooked seam, then the “replay” shows the dirt that was there before.
-- **Strange:** Give two otherwise identical doors opposite soundtracks. One creaks with gritty Foley; the other is quiet except for the closing latch. The two matched photos reveal why the split existed.
+- **Sports replay:** freeze on the cup-holder seam and use the replay device to show what was there before.
+- **Customer viewpoint:** show a customer noticing the finished interior, then recognizing the work only after the detailer shows the matched pair.
+- **Straight demonstration:** hold the same frame and let a clean before/after comparison carry the message without narration.
 
-**Recommendation:** Run the sports replay first. Freezing on the seam gives the viewer a place to look and makes an invisible detail the payoff. Finish on the actual side-by-side photos, not an invented cleanliness score. In a real brief, develop all three routes into comparable ads. For the sports replay, one variant could use a play-by-play voice while another uses only grease-pencil markings and the sound of the work. Those are variants of the replay, not two new concepts.
+These are sample executions, not documented past campaigns or validated audience results. If instead comparing this promise with the calculator's time-saving promise, say that the proposition changed and frame that as a separate decision.

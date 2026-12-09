@@ -21,9 +21,9 @@ Carry five facts between skills: audience and situation, observed evidence, the 
 
 ## Start with the creative, not the build
 
-Give the agent a product, real audience material, or a reference. For a creative assignment it should act like a creative director: make several distinct proofs of concept, develop variants inside each, and recommend one with taste before auditing for truth, fit, and feasibility. Research and testing stay available, but they are not the creative brief's default output.
+Give the agent a product, real audience material, or a reference. For a creative assignment it should act like a creative director: develop alternative concepts from the same brief, show them at comparable fidelity, and recommend which route best answers the brief. Research and testing stay available, but they are not the creative brief's default output.
 
-> Use [Creative Director Mode](references/creative-director-mode.md). Here's the product and what we know about the buyer. Make three different ad concepts, each with its own story and two usable variations. Show me all three at comparable fidelity, tell me which you would run first and why, and let me choose. Ground the claims; don't give me a build plan.
+> Use [Creative Director Mode](references/creative-director-mode.md). Here's the product and what we know about the buyer. Develop several genuinely different executions of one proposition. Show the routes at comparable fidelity, include meaningful variants where they clarify the choice, and recommend one against the brief. Cite the real method you used; don't invent a framework or change the product promise between executions.
 
 ## Documented methods and media references
 
